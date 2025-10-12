@@ -1,0 +1,180 @@
+/* -------- General Page -------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fcb69f, #a1c4fd, #c2e9fb, #d4fc79, #96e6a1, #f6d365, #fda085);
+    background-size: 600% 600%;
+    animation: gradientShift 18s ease infinite;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    transition: background 1s ease-in-out;
+}
+
+/* -------- Animated Background Keyframes -------- */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 50% 100%; }
+    50% { background-position: 100% 50%; }
+    75% { background-position: 50% 0%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* -------- Title -------- */
+h1 {
+    color: #ffffff;
+    margin-bottom: 25px;
+    font-size: 2.5rem;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+/* -------- Form -------- */
+form {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 500px;
+    transition: transform 0.2s ease;
+}
+form:hover { transform: translateY(-2px); }
+
+input, button {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dcdde1;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.3s ease;
+}
+input:focus {
+    border-color: #0097e6;
+    box-shadow: 0 0 10px rgba(0,151,230,0.6);
+}
+button {
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 12px rgba(0, 200, 200, 0.4);
+}
+button:hover {
+    background: linear-gradient(135deg, #00cec9, #0984e3);
+    transform: scale(1.08);
+    box-shadow: 0 0 18px rgba(0, 200, 255, 0.8);
+}
+
+/* -------- Images -------- */
+.images {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.images div {
+    text-align: center;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+.images img {
+    width: 380px;
+    height: 380px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+.images img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px rgba(255,255,255,0.6);
+}
+
+/* -------- Charts -------- */
+#chartContainer {
+    width: 100%;
+    max-width: 950px;
+    margin-bottom: 40px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#chartContainer:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(255,255,255,0.5);
+}
+
+/* -------- Cards -------- */
+#liveWeather h2 {
+    font-size: 1.8rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-align: center;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+.cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.cards-container div {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe, #55efc4);
+    background-size: 200% 200%;
+    animation: shineCard 6s ease infinite;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    min-width: 160px;
+    text-align: center;
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+.cards-container div:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 0 25px rgba(116,185,255,0.9), 0 0 40px rgba(162,155,254,0.8);
+}
+@keyframes shineCard {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* -------- Folium Map -------- */
+#mapContainer {
+    width: 100%;
+    max-width: 950px;
+    margin-bottom: 40px;
+    background: rgba(255,255,255,0.95);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#mapContainer:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(255,255,255,0.5);
+}
+#mapContainer iframe {
+    border-radius: 16px;
+    border: 2px solid #0984e3;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}

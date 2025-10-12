@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City Weather & Satellite Analysis</title>
+<link rel="stylesheet" href="styles.css">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<!-- jsPDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+<h1>City Weather & Satellite Analysis</h1>
+
+<form id="inputForm">
+    <input type="text" id="city" placeholder="Enter city" required>
+    <label>Start Date & Time:</label>
+    <input type="datetime-local" id="datetime1" required>
+    <label>End Date & Time:</label>
+    <input type="datetime-local" id="datetime2" required>
+    <button type="submit">Analyze</button>
+</form>
+
+<div class="images">
+    <div>
+        <p>Before</p>
+        <img id="img1" src="" alt="Satellite Image 1">
+    </div>
+    <div>
+        <p>After</p>
+        <img id="img2" src="" alt="Satellite Image 2">
+    </div>
+    <div>
+        <p>Overlay</p>
+        <img id="overlayImg" src="" alt="Overlay Image">
+    </div>
+</div>
+
+<div id="chartContainer">
+    <h2>Atmospheric & Economic Parameter Changes</h2>
+</div>
+
+<div id="liveWeather">
+    <h2>Live Parameters</h2>
+    <div id="liveParams" class="cards-container"></div>
+</div>
+
+<div id="mapContainer">
+    <h2>Parameter Map</h2>
+    <iframe id="paramMap" src="" width="100%" height="500"></iframe>
+</div>
+
+<button id="downloadPDF">Download PDF</button>
+
+<script src="script.js"></script>
+</body>
+</html>
